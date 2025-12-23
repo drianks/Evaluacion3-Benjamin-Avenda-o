@@ -15,9 +15,6 @@
 # o Sí un canal tiene restricciones (por ejemplo largo máximo), debe respetarse 
 # • El programa debe incluir una ejecución de prueba que registre varios destinos y simule el 
 # envío de 2 mensajes distintos mostrando el resumen.
-# El sistema debe ser implementado en Python, utilizando clases y métodos apropiados.
-# El usuario debe poder interactuar con el sistema a través de la consola.
-# El sistema debe aplicar metodos privados, getters y setters, encapsulamientos, polimorfismo, abstraccion, cuando corresponda
 
 from abc import ABC, abstractmethod
 import random   
@@ -35,6 +32,7 @@ class Notificacion(ABC):
     @abstractmethod
     def get_destino(self):
         pass
+
 
 
 
